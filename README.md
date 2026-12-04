@@ -1,5 +1,7 @@
 # Nibras Nova — Advanced Premium Android Web Browser (`v1.0.2`)
 
+Website: https://nibrascode.com/apps/nibras-nova
+
 **Brand Ecosystem:** Nibras Code  
 **Package:** `com.nibras.nova`  
 **Stack:** Kotlin 2.0.21, Jetpack Compose (Material 3), AndroidX WebKit (`1.12.1`), Room (`2.6.1`), DataStore (`1.1.1`), Hilt (`2.52`), CameraX + ZXing, ML Kit Translate, AndroidX Biometric.
